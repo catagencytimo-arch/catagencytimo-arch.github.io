@@ -204,6 +204,18 @@ details.faq .a p:last-child{margin-bottom:0}
 .page-head{padding:18px 0 2px}
 .page-head h1{font-size:clamp(27px,4.4vw,38px);margin-bottom:8px}
 .crumb{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:6px}
+
+/* screenshots: gifts, withdrawals, steps */
+.shots{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:14px}
+.shot{margin:0;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.shot img{width:100%;height:auto;display:block;background:#f1ecdf}
+.shot figcaption{font-size:12.5px;color:#5b6674;padding:9px 12px;line-height:1.5}
+.walk{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:14px}
+.walk .wcard{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.walk .wnum{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:var(--deep);color:#f0e3c4;font-weight:800;font-size:14px;margin:12px 13px 0}
+.walk img{width:100%;height:auto;display:block;margin-top:9px;background:#f1ecdf}
+.walk p{font-size:13.5px;color:#46515f;margin:10px 13px 14px;line-height:1.6}
+@media(max-width:560px){.shots,.walk{grid-template-columns:1fr}}
 </style>
 </head><body>
 <header class="top"><div class="wrap top-in">
@@ -322,12 +334,29 @@ details.faq .a p:last-child{margin-bottom:0}
 <section class="sec" id="how"><div class="wrap">
   <div class="eyebrow">Getting in</div>
   <h2>How to join agency in Timo Club, step by step</h2>
-  <ol class="steps">
-    <li><span class="num">1</span><div><h3>Install the app and register</h3><p>Download Timo Club, sign up, and type the invite code RWBDUY in the code box on the sign-up screen. The code is what links your account to the agency.</p></div></li>
-    <li><span class="num">2</span><div><h3>Do the verification inside the app</h3><p>The app asks you to confirm that you are a woman and shows you the steps. Follow them exactly as they appear.</p></div></li>
-    <li><span class="num">3</span><div><h3>Fill your profile</h3><p>Choose a picture from the set the agency shares on its WhatsApp channel, and complete the profile fields the app asks for.</p></div></li>
-    <li><span class="num">4</span><div><h3>Start answering, then withdraw</h3><p>Reply to the messages that arrive. From the earnings screen inside the app you withdraw whenever you want.</p></div></li>
-  </ol>
+  <p class="p">Four steps, in the order the app shows them, with the same screens the Arabic page walks through.</p>
+  <div class="walk">
+    <div class="wcard">
+      <span class="wnum">1</span>
+      <img src="./img/step1.jpg" alt="Searching for the Timo Club app in the phone store" width="640" height="800" loading="lazy" decoding="async">
+      <p>Open the store on your phone, search Timo Club, and install the app.</p>
+    </div>
+    <div class="wcard">
+      <span class="wnum">2</span>
+      <img src="./img/step2.jpg" alt="The sign-in screen inside the Timo Club app, with the Google button marked" width="640" height="800" loading="lazy" decoding="async">
+      <p>Open the app and sign in with your Google account.</p>
+    </div>
+    <div class="wcard">
+      <span class="wnum">3</span>
+      <img src="./img/step3.jpg" alt="The profile screen inside the app, with RWBDUY written in the invite-code box" width="640" height="800" loading="lazy" decoding="async">
+      <p>Complete your profile: choose female, confirm you are 18 or above, and type RWBDUY in the invite-code box, then tap Next. The verification happens inside the app, in the steps it shows you.</p>
+    </div>
+    <div class="wcard">
+      <span class="wnum">4</span>
+      <img src="./img/step4.jpg" alt="The messages screen inside the app, with the agency group marked" width="640" height="800" loading="lazy" decoding="async">
+      <p>Open messages and join the agency group, where the free training and the host centre are.</p>
+    </div>
+  </div>
   <div class="btns" style="margin-top:6px"><a class="btn btn-dark" href="https://catagency-apply.com/join" target="_blank" rel="noopener noreferrer">Register with the code RWBDUY</a></div>
 </div></section>
 
@@ -393,6 +422,30 @@ details.faq .a p:last-child{margin-bottom:0}
     <div class="card"><h3>PayPal</h3><p>Withdraw to a PayPal account, when it is offered on your screen.</p></div>
   </div>
   <div class="note"><b>You withdraw yourself:</b> the withdrawal happens from inside the app, by you, and it starts from the first dollar. 20,000 diamonds is 1 US dollar, and that is also the smallest withdrawal. The methods shown in your own account, for your country, are the ones that apply, so look at your own withdrawal screen before you count on a particular method. We cannot confirm a method for a country in advance.</div>
+</div></section>
+
+<section class="sec"><div class="wrap">
+  <div class="eyebrow">From our own records</div>
+  <h2>Gifts and withdrawals, as they look in the app</h2>
+  <p class="p">Screenshots from the agency's own account, the same ones we publish on the Arabic site: a gift that arrived, and withdrawals that were paid. Names, faces and account numbers are hidden. The amounts are the ones in those records, not a promise of what you will earn.</p>
+  <div class="shots">
+    <figure class="shot">
+      <img src="./img/gift-1.jpg" alt="A gift received inside the Timo Club app, with the diamonds it added" width="1048" height="336" loading="lazy" decoding="async">
+      <figcaption>A gift received inside the app, and the diamonds it added to the account.</figcaption>
+    </figure>
+    <figure class="shot">
+      <img src="./img/pw6.jpg" alt="The withdrawal records inside the Timo Club app" width="640" height="800" loading="lazy" decoding="async">
+      <figcaption>The withdrawal records inside the app, each one marked as a successful withdrawal.</figcaption>
+    </figure>
+    <figure class="shot">
+      <img src="./img/withdraw-example-app.png" alt="A withdrawal request inside the app before it is confirmed, with the account number hidden" width="720" height="1600" loading="lazy" decoding="async">
+      <figcaption>A withdrawal request inside the app before it is confirmed. The account number is hidden.</figcaption>
+    </figure>
+    <figure class="shot">
+      <img src="./img/withdraw-example-receipt.png" alt="A payment that arrived on a wallet, with the name and number hidden" width="670" height="690" loading="lazy" decoding="async">
+      <figcaption>A payment that arrived on a wallet, with the name and the wallet number hidden.</figcaption>
+    </figure>
+  </div>
 </div></section>
 
 <section class="sec"><div class="wrap">

@@ -204,6 +204,18 @@ details.faq .a p:last-child{margin-bottom:0}
 .page-head{padding:18px 0 2px}
 .page-head h1{font-size:clamp(27px,4.4vw,38px);margin-bottom:8px}
 .crumb{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:6px}
+
+/* screenshots: gifts, withdrawals, steps */
+.shots{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:14px}
+.shot{margin:0;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.shot img{width:100%;height:auto;display:block;background:#f1ecdf}
+.shot figcaption{font-size:12.5px;color:#5b6674;padding:9px 12px;line-height:1.5}
+.walk{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:14px}
+.walk .wcard{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.walk .wnum{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:var(--deep);color:#f0e3c4;font-weight:800;font-size:14px;margin:12px 13px 0}
+.walk img{width:100%;height:auto;display:block;margin-top:9px;background:#f1ecdf}
+.walk p{font-size:13.5px;color:#46515f;margin:10px 13px 14px;line-height:1.6}
+@media(max-width:560px){.shots,.walk{grid-template-columns:1fr}}
 </style>
 </head><body>
 <header class="top"><div class="wrap top-in">
@@ -286,6 +298,24 @@ details.faq .a p:last-child{margin-bottom:0}
 <section class="sec">
   <h2>Timo Club withdrawal proof</h2>
   <p class="p">A withdrawal proof is a record of a withdrawal that was really paid: the request, the amount and the payment, with names, faces and account numbers hidden. Ask the team on WhatsApp and they will send you the real records, so you can compare them with the withdrawal screen in your own account before you start.</p>
+  <div class="shots">
+    <figure class="shot">
+      <img src="./img/gift-1.jpg" alt="A gift received inside the Timo Club app, with the diamonds it added" width="1048" height="336" loading="lazy" decoding="async">
+      <figcaption>A gift received inside the app, and the diamonds it added to the account.</figcaption>
+    </figure>
+    <figure class="shot">
+      <img src="./img/pw6.jpg" alt="The withdrawal records inside the Timo Club app" width="640" height="800" loading="lazy" decoding="async">
+      <figcaption>The withdrawal records inside the app, each one marked as a successful withdrawal.</figcaption>
+    </figure>
+    <figure class="shot">
+      <img src="./img/withdraw-example-app.png" alt="A withdrawal request inside the app before it is confirmed, with the account number hidden" width="720" height="1600" loading="lazy" decoding="async">
+      <figcaption>A withdrawal request inside the app before it is confirmed. The account number is hidden.</figcaption>
+    </figure>
+    <figure class="shot">
+      <img src="./img/withdraw-example-receipt.png" alt="A payment that arrived on a wallet, with the name and number hidden" width="670" height="690" loading="lazy" decoding="async">
+      <figcaption>A payment that arrived on a wallet, with the name and the wallet number hidden.</figcaption>
+    </figure>
+  </div>
   <div class="note"><b>What a proof does not do:</b> it shows that withdrawals were paid, not how much you will earn. Earnings differ from one woman to another, and there is no guaranteed income.</div>
 </section>
 <section class="close-block" id="start">
