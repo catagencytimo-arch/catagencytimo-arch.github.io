@@ -133,3 +133,6 @@
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', mount);
   else mount();
 })();
+
+/* second agent WhatsApp button (added 24 Dec 2026) */
+(function(){try{var L="https://wa.me/201559107281";var as=document.querySelectorAll('a[href*="wa.me/201558065566"]');for(var i=0;i<as.length;i++){var a=as[i];if(a.getAttribute('data-a2')){continue;}var b=a.cloneNode(true);b.setAttribute('href',L);b.setAttribute('data-a2','1');var t=(a.textContent||'').trim();b.textContent=t+' (2)';a.parentNode.insertBefore(b,a.nextSibling);}}catch(e){}})();
